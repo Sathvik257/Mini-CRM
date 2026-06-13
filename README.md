@@ -234,3 +234,4 @@ Recommended settings:
 4. Code: walk through `crmIntelligence.ts`, `channelSimulator.ts`, and the launch/receipt handlers in `App.tsx`.
 5. AI workflow: explain how AI helped scope, implement, review, and sharpen tradeoffs.
 # Mini-CRM
+# Mini-CRM
