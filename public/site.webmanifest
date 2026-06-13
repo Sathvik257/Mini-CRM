@@ -1,0 +1,17 @@
+{
+  "name": "Mini CRM",
+  "short_name": "Mini CRM",
+  "description": "AI-native mini CRM for shopper campaigns and simulated channel callbacks.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6faf8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

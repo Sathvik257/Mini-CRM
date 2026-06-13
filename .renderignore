@@ -1,0 +1,12 @@
+node_modules
+dist
+*.log
+*.zip
+*.png
+Justice-GPT-upgraded/
+Justice-GPT*/
+*Justice GPT*
+JVT0PNEZC5.txt
+notepad .env.txt
+/data/
+/scripts/
