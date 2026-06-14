@@ -1,0 +1,26 @@
+{
+  "name": "mini-crm",
+  "private": true,
+  "version": "0.0.0",
+  "description": "AI-native mini CRM for shopper segmentation, campaign planning, and simulated channel callbacks.",
+  "type": "module",
+  "engines": {
+    "node": "20.x"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace frontend run dev",
+    "build": "npm --workspace frontend run build",
+    "check": "npm run typecheck && npm run lint && npm run server:check && npm run build",
+    "lint": "npm --workspace frontend run lint",
+    "preview": "npm --workspace frontend run preview",
+    "server:channel": "npm --workspace backend run channel",
+    "server:check": "npm --workspace backend run check",
+    "server:crm": "npm --workspace backend run crm",
+    "server:dev": "npm --workspace backend run dev",
+    "typecheck": "npm --workspace frontend run typecheck"
+  }
+}

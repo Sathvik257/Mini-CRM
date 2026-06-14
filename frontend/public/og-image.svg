@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Mini CRM preview">
+  <rect width="1200" height="630" fill="#f6faf8"/>
+  <rect x="56" y="56" width="1088" height="518" rx="24" fill="#0c0a09"/>
+  <rect x="92" y="92" width="80" height="80" rx="18" fill="#111827"/>
+  <path d="M137 107 112 149h19l-6 33 32-49h-20l10-26Z" fill="none" stroke="#5eead4" stroke-width="7" stroke-linejoin="round"/>
+  <text x="208" y="132" fill="#5eead4" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2">MINI CRM</text>
+  <text x="92" y="245" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="900">AI-native shopper CRM</text>
+  <text x="96" y="315" fill="#d6d3d1" font-family="Inter, Arial, sans-serif" font-size="30">Segment audiences, personalize messages, launch campaigns,</text>
+  <text x="96" y="360" fill="#d6d3d1" font-family="Inter, Arial, sans-serif" font-size="30">and watch callback-driven performance in real time.</text>
+  <rect x="94" y="438" width="210" height="74" rx="12" fill="#ccfbf1"/>
+  <text x="126" y="484" fill="#042f2e" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">AI Review</text>
+  <rect x="336" y="438" width="266" height="74" rx="12" fill="#fef3c7"/>
+  <text x="368" y="484" fill="#78350f" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Channel Stub</text>
+  <rect x="634" y="438" width="238" height="74" rx="12" fill="#e0f2fe"/>
+  <text x="666" y="484" fill="#075985" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Callbacks</text>
+</svg>

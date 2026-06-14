@@ -1,0 +1,13 @@
+{
+  "name": "mini-crm-backend",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Stubbed CRM and channel services for the Mini CRM callback lifecycle.",
+  "type": "module",
+  "scripts": {
+    "channel": "node src/channel-service.mjs",
+    "check": "node --check src/http-utils.mjs && node --check src/crm-service.mjs && node --check src/channel-service.mjs && node --check src/dev-all.mjs",
+    "crm": "node src/crm-service.mjs",
+    "dev": "node src/dev-all.mjs"
+  }
+}
